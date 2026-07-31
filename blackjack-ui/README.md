@@ -1,175 +1,70 @@
-# ♠️ Blackjack Game
+# Getting Started with Create React App
 
-A full-stack Blackjack web application built with **React** and **Flask**. Players can start a new game, hit, stand, and play against a computer dealer using standard Blackjack rules.
+This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
-## Features
+## Available Scripts
 
-- 🎮 Play Blackjack against the dealer
-- ♠️ Randomly shuffled 52-card deck
-- 🃏 Hit and Stand actions
-- 🧮 Automatic score calculation
-- ✅ Ace value adjustment (11 → 1 when necessary)
-- 🏆 Automatic winner detection
-- 🔄 Start a new game anytime
-- 🌐 React frontend communicating with a Flask backend using REST API
+In the project directory, you can run:
 
----
+### `npm start`
 
-## Technologies Used
+Runs the app in the development mode.\
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-### Frontend
-- React
-- JavaScript
-- HTML5
-- CSS3
+The page will reload when you make changes.\
+You may also see any lint errors in the console.
 
-### Backend
-- Python
-- Flask
-- Flask-CORS
+### `npm test`
 
----
+Launches the test runner in the interactive watch mode.\
+See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-## Project Structure
+### `npm run build`
 
-```
-blackjack-game/
-│
-├── backend/
-│   ├── app.py
-│   └── blackjack.py
-│
-├── blackjack-ui/
-│   ├── src/
-│   ├── public/
-│   └── package.json
-│
-├── requirements.txt
-└── README.md
-```
+Builds the app for production to the `build` folder.\
+It correctly bundles React in production mode and optimizes the build for the best performance.
 
----
+The build is minified and the filenames include the hashes.\
+Your app is ready to be deployed!
 
-## Installation
+See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-### 1. Clone the repository
+### `npm run eject`
 
-```bash
-git clone https://github.com/YOUR_USERNAME/blackjack-game.git
-cd blackjack-game
-```
+**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-### 2. Create a Python virtual environment
+If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-```bash
-python -m venv .venv
-```
+Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-Activate it:
+You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-**Windows**
+## Learn More
 
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
+You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
-### 3. Install backend dependencies
+To learn React, check out the [React documentation](https://reactjs.org/).
 
-```bash
-pip install -r requirements.txt
-```
+### Code Splitting
 
-### 4. Install frontend dependencies
+This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-```bash
-cd blackjack-ui
-npm install
-```
+### Analyzing the Bundle Size
 
----
+This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
 
-## Running the Application
+### Making a Progressive Web App
 
-### Start the Flask backend
+This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
 
-```bash
-cd backend
-python app.py
-```
+### Advanced Configuration
 
-Runs on:
+This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
 
-```
-http://127.0.0.1:5000
-```
+### Deployment
 
-### Start the React frontend
+This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
 
-Open a second terminal:
+### `npm run build` fails to minify
 
-```bash
-cd blackjack-ui
-npm start
-```
-
-Runs on:
-
-```
-http://localhost:3000
-```
-
----
-
-## How It Works
-
-The React frontend sends requests to the Flask backend using the Fetch API.
-
-Example flow:
-
-```
-Player clicks "Hit"
-        ↓
-React sends POST request
-        ↓
-Flask receives request
-        ↓
-Game logic updates
-        ↓
-JSON response returned
-        ↓
-React updates the UI
-```
-
----
-
-## Future Improvements
-
-- Playing card images
-- Improved casino-style UI
-- Card dealing animations
-- Sound effects
-- Betting system
-- Multiple rounds
-- Player statistics
-- Responsive mobile design
-
----
-
-## What I Learned
-
-This project helped me learn:
-
-- Building REST APIs with Flask
-- Creating React components
-- Frontend and backend communication
-- State management
-- Game logic implementation
-- JSON data exchange
-- Working with Git and GitHub
-- Full-stack application development
-
----
-
-## License
-
-This project is for educational and portfolio purposes.
+This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)

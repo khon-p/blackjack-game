@@ -55,7 +55,7 @@ blackjack-game/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/blackjack-game.git
+git clone https://github.com/khon-p/blackjack-game.git
 cd blackjack-game
 ```
 

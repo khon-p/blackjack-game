@@ -9,12 +9,16 @@ function App() {
   const [dealerScore, setDealerScore] = useState("??");
   const [winner, setWinner] = useState(null);
 
+  const API_URL =
+  process.env.REACT_APP_API_URL || "http://127.0.0.1:5000";
+
   const callApi = async (endpoint) => {
-    const res = await fetch(`http://127.0.0.1:5000/${endpoint}`, {
-      method: "POST",
-    });
-    return res.json();
-  };
+  const res = await fetch(`${API_URL}/${endpoint}`, {
+    method: "POST",
+  });
+
+  return res.json();
+};
 
   const startGame = async () => {
     const data = await callApi("start");

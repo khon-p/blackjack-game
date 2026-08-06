@@ -5,6 +5,13 @@ import random
 app = Flask(__name__)
 CORS(app)
 
+@app.route("/")
+def home():
+    return {
+        "message": "Khon's Blackjack Game is running!",
+        "status": "success"
+    }
+
 # Card values
 suits = ['Hearts', 'Diamonds', 'Clubs', 'Spades']
 ranks = [
@@ -89,7 +96,7 @@ def game_state():
     )
     return {
         "player": serialize_hand(player_hand),
-        "dealer": serialize_hand(dealer_hand, hide_second=not reveal_dealer),
+        "dealer": serialize_hand(dealer_hand, hide_second = not reveal_dealer),
         "player_score": calculate_score(player_hand),
         "dealer_score": dealer_score_display,
         "game_over": game_over,

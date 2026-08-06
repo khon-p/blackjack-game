@@ -1,38 +1,143 @@
-.App {
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #111;
+}
+
+.game {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.table {
+  width: 900px;
+  min-height: 650px;
+  background: radial-gradient(circle, #0b7a35 0%, #065426 100%);
+  border: 12px solid #8b5a2b;
+  border-radius: 40px;
+  box-shadow:
+    0 0 40px rgba(0,0,0,.6),
+    inset 0 0 30px rgba(255,255,255,.08);
+  color: white;
+  padding: 30px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.title {
+  font-size: 48px;
+  color: gold;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.hand {
+  margin: 35px 0;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.score {
+  color: gold;
+  font-size: 22px;
+}
+
+.cards {
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: nowrap;
+  margin-top: 15px;
 }
 
-.App-link {
-  color: #61dafb;
+.card-rank {
+  font-size: 24px;
+  font-weight: bold;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.card-suit {
+  font-size: 42px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.red {
+  color: crimson;
+}
+
+.black {
+  color: black;
+}
+
+.back {
+  background: repeating-linear-gradient(
+    45deg,
+    darkred,
+    darkred 8px,
+    red 8px,
+    red 16px
+  );
+  color: gold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 48px;
+}
+
+.card {
+  width: 90px;
+  height: 130px;
+  background: white;
+  color: black;
+  border-radius: 12px;
+  border: 2px solid #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 14px;
+  box-shadow: 0 8px 15px rgba(0,0,0,.4);
+}
+
+.buttons {
+  margin: 25px 0;
+}
+
+button {
+  margin: 8px;
+  padding: 12px 24px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.message {
+  margin-top: 25px;
+  font-size: 30px;
+  color: gold;
+}
+
+.card-image {
+  width: 90px;
+  height: 126px;
+  flex: 0 0 auto;
+  display: inline-block;
+  filter: drop-shadow(0 8px 8px rgba(0,0,0,.4));
+  transition: transform 0.2s ease;
+}
+
+.card-image svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.card-image:hover {
+  transform: translateY(-8px);
 }

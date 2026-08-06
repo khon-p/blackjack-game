@@ -2,7 +2,14 @@
 
 A full-stack Blackjack web application built with **React** and **Flask**. Players can start a new game, hit, stand, and play against a computer dealer using standard Blackjack rules.
 
-## Features
+## 🎮 Live Demo
+
+**Play the game here:**  
+👉 https://blackjack-game-seven-smoky.vercel.app
+
+---
+
+## ✨ Features
 
 - 🎮 Play Blackjack against the dealer
 - ♠️ Randomly shuffled 52-card deck
@@ -11,11 +18,11 @@ A full-stack Blackjack web application built with **React** and **Flask**. Playe
 - ✅ Ace value adjustment (11 → 1 when necessary)
 - 🏆 Automatic winner detection
 - 🔄 Start a new game anytime
-- 🌐 React frontend communicating with a Flask backend using REST API
+- 🌐 React frontend communicating with a Flask backend using a REST API
 
 ---
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 ### Frontend
 - React
@@ -28,11 +35,15 @@ A full-stack Blackjack web application built with **React** and **Flask**. Playe
 - Flask
 - Flask-CORS
 
+### Deployment
+- Vercel (Frontend)
+- Render (Backend)
+
 ---
 
-## Project Structure
+## 📁 Project Structure
 
-```
+```text
 blackjack-game/
 │
 ├── backend/
@@ -50,7 +61,7 @@ blackjack-game/
 
 ---
 
-## Installation
+## 🚀 Installation
 
 ### 1. Clone the repository
 
@@ -65,9 +76,7 @@ cd blackjack-game
 python -m venv .venv
 ```
 
-Activate it:
-
-**Windows**
+Activate it (Windows):
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
@@ -88,7 +97,7 @@ npm install
 
 ---
 
-## Running the Application
+## ▶️ Running the Application
 
 ### Start the Flask backend
 
@@ -120,18 +129,16 @@ http://localhost:3000
 
 ---
 
-## How It Works
+## ⚙️ How It Works
 
-The React frontend sends requests to the Flask backend using the Fetch API.
-
-Example flow:
+The React frontend communicates with the Flask backend using the Fetch API.
 
 ```
 Player clicks "Hit"
         ↓
 React sends POST request
         ↓
-Flask receives request
+Flask processes the request
         ↓
 Game logic updates
         ↓
@@ -142,20 +149,20 @@ React updates the UI
 
 ---
 
-## Future Improvements
+## 🚧 Future Improvements
 
-- Playing card images
-- Improved casino-style UI
-- Card dealing animations
-- Sound effects
-- Betting system
-- Multiple rounds
-- Player statistics
-- Responsive mobile design
+- 🃏 Playing card images
+- 🎨 Improved casino-style UI
+- 🎞️ Card dealing animations
+- 🔊 Sound effects
+- 💰 Betting system
+- 🔄 Multiple rounds
+- 📊 Player statistics
+- 📱 Responsive mobile design
 
 ---
 
-## What I Learned
+## 📚 What I Learned
 
 This project helped me learn:
 
@@ -165,11 +172,11 @@ This project helped me learn:
 - State management
 - Game logic implementation
 - JSON data exchange
-- Working with Git and GitHub
-- Full-stack application development
+- Git and GitHub workflow
+- Deploying full-stack applications with Render and Vercel
 
 ---
 
-## License
+## 📄 License
 
-This project is for educational and portfolio purposes.
+This project is intended for educational and portfolio purposes.
